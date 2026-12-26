@@ -1,0 +1,15 @@
+_lame_init
+_lame_set_in_samplerate
+_lame_set_num_channels
+_lame_set_brate
+_lame_set_VBR
+_lame_set_VBR_quality
+_lame_set_quality
+_lame_set_bWriteVbrTag
+_lame_set_write_id3tag_automatic
+_lame_init_params
+_lame_encode_buffer_interleaved
+_lame_encode_flush
+_lame_get_lametag_frame
+_lame_close
+_get_lame_version
